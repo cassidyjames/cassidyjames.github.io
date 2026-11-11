@@ -26,8 +26,6 @@ I dislike Amazon since they’re extremely [anti-competitive](https://www.yalela
 - [ClockWorkSynergy](https://www.clockworksynergy.com/) or [Barton Watch Bands](https://www.bartonwatchbands.com/){: onclick="plausible('Wishlist: Barton Watch Bands');"}  for watch bands/straps.
 
 - [Arctic Buffalo](https://arcticbuffalo.com/collections/0g-8mm-filter) or [So Scene](https://www.soscene.com/0-gauge-8mm/){: onclick="plausible('Wishlist: So Scene');"} for jewelry (guages/plugs).
-
-- [Google Shopping](https://shopping.google.com/) - Huge selection since they partner with _a ton_ of large and small retailers like Target, Best Buy, Costco, Fry's, Home Depot, etc. However, they changed it recently and it's a little harder to use.
 </details>
 
 ---
@@ -87,12 +85,12 @@ I love simple and fun games to play with friends. Some examples of what we have:
 
 _A.k.a. stuff to do instead of just… stuff._
 
-* Meow Wolf tickets (opening in Denver, 2021)
-* Regal Cinemas movie tickets (date night!)
-* Local Denver food gift certificates (more date nights!)
-* Denver museum or zoo tickets
-* [Denver Center for the Performing Arts](https://denvercenter.org){: onclick="plausible('Wishlist: DCPA');"} gift certificate
-* Concert tickets to Panic! at the Disco, Fall Out Boy, Twenty-One Pilots, or any of [these artists](https://www.last.fm/user/cassidyjames/library/artists)
+- Meow Wolf tickets (or season pass 🤩)
+- Movie theater gift cards (date night!)
+- Local Denver food gift certificates (more date nights!)
+- Denver museum or zoo tickets
+- [Denver Center for the Performing Arts](https://denvercenter.org){: onclick="plausible('Wishlist: DCPA');"} gift certificate
+- Concert tickets for pop-punk/emo shows, Twenty-One Pilots, or any of [these artists](https://www.last.fm/user/cassidyjames/library/artists)
 
 ---
 
@@ -150,10 +148,11 @@ Instead of giving to me directly, you can always give to one of these causes. I�
 ## Vinyl LPs
 </summary>
 
-_A.k.a. Katie got a turntable…_ 😁
+_We have a turntable and fancy amp!_
 
 In no particular order at all.
 
+- **Your favorite album**: I love listening to different music and your favorite album will make me think of you every time 😊
 - Hamilton (Original Broadway Cast Recording)
 - Uncharted Nathan Drake Collection
 - [The Music of Destiny](https://bungiestore.com/products/the-music-of-destiny-volume-i-limited-edition-collectors-vinyl-box-set) - This was a limited-release, so it's on eBay for like $300. 😬
@@ -181,7 +180,6 @@ In no particular order at all.
   - Believers Never Die
   - Believers Never Die (Vol. 2)
 - Panic! at the Disco
-  - A Fever You Can't Sweat Out
   - Vices & Virtues
   - Pretty. Odd.
 - Waterparks (any album)
