@@ -38,8 +38,10 @@ Links point to the Gift Hero item, so please **confirm the gift on Gift Hero** i
 
 Image | Link | Price | Notes
 ------|------|-------|------
-![Home Assistant](https://res.cloudinary.com/gift-hero/image/upload/t_item-detail/epfhrmjaahhzkng6obcy?_a=BAAAV6GY) | [Home Assistant Voice Preview](https://www.gifthero.com/items/705ac295-b7dc-4dca-a205-b9cab19cf6c8) | **$59** | Replacing Google/Nest smart speakers with local control!
-![microSD](https://res.cloudinary.com/gift-hero/image/upload/t_item-detail/f562adde-e880-4404-b568-d3fb71e4a102?_a=BAAAV6GY) | [Quality 128 GB microSD Cards](https://www.gifthero.com/items/96c8135b-40a0-44a5-8872-e5f94670d081) | **$19** | Reputable brand and decent speed for smart home, 3D printing, games, etc.
+![Ollee Watch](https://res.cloudinary.com/gift-hero/image/upload/t_item-detail/56887554-43de-4edc-a240-6b7535da1dbd) | [Ollee Watch Kit](https://www.gifthero.com/items/5b18dbaa-5018-4bf3-a1e7-a28caaa90a19) | **$55** |
+![goodr sunglasses](https://res.cloudinary.com/gift-hero/image/upload/t_item-detail/v1/ugc/items/l4kvnwgxxbdh67l97xba) | [goodr OG Sunglasses](https://www.gifthero.com/items/1f5d6740-c82c-47a1-bdc7-01316a2506fb) | **$30** | Pink
+![microSD](https://res.cloudinary.com/gift-hero/image/upload/t_item-detail/47b737fc-7889-4908-8a78-cd1d69ef047f) | [1 TB microSD Card](https://www.gifthero.com/items/2fc547bd-8849-4147-ab86-a159a7b6037e) | **$175** | Fast & reliable, for gaming
+![Steam](https://res.cloudinary.com/gift-hero/image/upload/t_item-detail/99186c15-4b14-4370-a1ea-fe2902c2f186) | [Steam Gift Card](https://www.gifthero.com/items/6df518ed-1b75-4999-9d56-70f9f2b0b73e) | **$10** | Any amount, really!
 
 ---
 
